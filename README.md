@@ -2,9 +2,9 @@
 
 <img src="public/art/hero-character.png" alt="Shivam Jaiswal Sumi-e Portrait" width="210" />
 
-# scroll · Shivam Jaiswal — Emakimono Portfolio
+# Portfolio
 
-**An interactive Japanese handscroll (*Emakimono*) developer portfolio blending traditional *sumi-e* watercolor aesthetics with modern React, TypeScript, HTML5 Canvas, and CSS3 choreography.**
+**An interactive handscroll developer portfolio blending traditional watercolor aesthetics with modern React, TypeScript, HTML5 Canvas, and CSS3 choreography.**
 
 [![React](https://img.shields.io/badge/React-18.3.1-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](#tech-stack)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6.3-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](#tech-stack)
@@ -20,7 +20,7 @@
 
 ## ✨ Overview
 
-Built as an interactive horizontal handscroll (*Emakimono*) framed by twin crimson lacquer scroll rods and golden silk brocade borders, this portfolio showcases **Shivam Jaiswal** (B.Tech CSE `'29` at KIET Group of Institutions, AWS Certified Cloud Practitioner, Infosys Springboard Java & Spring certified) through tactile brushwork, physics-eased motion, and zero-clutter navigation.
+Built as an interactive horizontal handscroll  framed by twin crimson lacquer scroll rods and golden silk brocade borders, this portfolio showcases **Shivam Jaiswal** (B.Tech CSE `'29` at KIET Group of Institutions, AWS Certified Cloud Practitioner, Infosys Springboard Java & Spring certified) through tactile brushwork, physics-eased motion, and zero-clutter navigation.
 
 On viewports `< 1024px`, it automatically switches to a responsive vertical editorial layout ([`MobileEditorialView.tsx`](src/components/MobileEditorialView.tsx)) with full modal and project dossier parity.
 
